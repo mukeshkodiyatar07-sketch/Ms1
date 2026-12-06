@@ -1,0 +1,28 @@
+BUILD MS BROWSER USING ONLY YOUR ANDROID PHONE
+================================================
+
+1. Download and extract MS_Browser_Android_Project.zip on your phone.
+2. Sign in to https://github.com or create a free account.
+3. In GitHub, create a new repository named MSBrowser. Set it to Public
+   for the simplest GitHub Actions setup.
+4. Open the repository, choose Add file > Upload files.
+5. Upload ALL files and folders from the extracted project, including
+   the hidden .github/workflows/build.yml file.
+   If your mobile file picker hides .github, use GitHub's web editor:
+   create .github/workflows/build.yml and paste the workflow file.
+6. Commit the files.
+7. Open the repository's Actions tab.
+8. Select "Build MS Browser APK".
+9. Press "Run workflow", then confirm.
+10. Wait for the run to finish successfully.
+11. Open the completed workflow run, scroll to Artifacts,
+    and download MS-Browser-debug-apk.
+12. Extract the downloaded artifact ZIP. Install app-debug.apk.
+    Allow "Install unknown apps" for the browser/file manager if Android asks.
+
+IMPORTANT:
+- This uses GitHub Actions cloud build; no PC or Android IDE is needed.
+- Keep the repository public if using GitHub Free with standard public
+  repository Actions access. GitHub account and usage limits apply.
+- This creates a debug APK, suitable for testing and personal installation.
+- Do not share signing keys or passwords in the repository.
